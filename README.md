@@ -4,6 +4,7 @@
 
 ***DARNA HEALTH INTELLIGENCE V2.5***
 
+AGENTIC DARNAHI BEING RELEASED
 
 **Self Hosted Health_Server is DARNA.HI V2.5**
 
